@@ -39,7 +39,6 @@ ENV/
 .langgraph/
 .cache/
 logs/
-output/
 
 # OS specific
 .DS_Store
